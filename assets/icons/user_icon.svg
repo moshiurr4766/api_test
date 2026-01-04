@@ -1,0 +1,11 @@
+<svg width="56" height="52" viewBox="0 0 56 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-40" y="-40" width="136" height="132"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(20px);clip-path:url(#bgblur_0_225_66960_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="40">
+<path d="M0 12C0 5.37258 5.37258 0 12 0H44C50.6274 0 56 5.37258 56 12V40C56 46.6274 50.6274 52 44 52H12C5.37258 52 0 46.6274 0 40V12Z" fill="#47E0E7" fill-opacity="0.08"/>
+<path opacity="0.4" d="M28 17.5C30.7614 17.5 33 19.7386 33 22.5C33 25.2614 30.7614 27.5 28 27.5C31.866 27.5 35 30.634 35 34.5H21C21 30.634 24.134 27.5 28 27.5C25.2386 27.5 23 25.2614 23 22.5C23 19.7386 25.2386 17.5 28 17.5Z" fill="#111111"/>
+<path d="M33 22.5C33 19.7386 30.7614 17.5 28 17.5C25.2386 17.5 23 19.7386 23 22.5C23 25.2614 25.2386 27.5 28 27.5C30.7614 27.5 33 25.2614 33 22.5Z" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35 34.5C35 30.634 31.866 27.5 28 27.5C24.134 27.5 21 30.634 21 34.5" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_225_66960_clip_path" transform="translate(40 40)"><path d="M0 12C0 5.37258 5.37258 0 12 0H44C50.6274 0 56 5.37258 56 12V40C56 46.6274 50.6274 52 44 52H12C5.37258 52 0 46.6274 0 40V12Z"/>
+</clipPath></defs>
+</svg>

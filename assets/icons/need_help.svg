@@ -1,0 +1,15 @@
+<svg width="56" height="52" viewBox="0 0 56 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-40" y="-40" width="136" height="132"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(20px);clip-path:url(#bgblur_0_1001_123653_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="40">
+<path d="M0 12C0 5.37258 5.37258 0 12 0H44C50.6274 0 56 5.37258 56 12V40C56 46.6274 50.6274 52 44 52H12C5.37258 52 0 46.6274 0 40V12Z" fill="#47E0E7" fill-opacity="0.08"/>
+<path opacity="0.4" d="M19 18.5C19 17.6716 19.6716 17 20.5 17H22.5C23.3284 17 24 17.6716 24 18.5V20.5C24 21.3284 23.3284 22 22.5 22H20.5C19.6716 22 19 21.3284 19 20.5V18.5Z" fill="#111111"/>
+<path opacity="0.4" d="M19 31.5C19 30.6716 19.6716 30 20.5 30H22.5C23.3284 30 24 30.6716 24 31.5V33.5C24 34.3284 23.3284 35 22.5 35H20.5C19.6716 35 19 34.3284 19 33.5V31.5Z" fill="#111111"/>
+<path d="M19 18.5C19 17.6716 19.6716 17 20.5 17H22.5C23.3284 17 24 17.6716 24 18.5V20.5C24 21.3284 23.3284 22 22.5 22H20.5C19.6716 22 19 21.3284 19 20.5V18.5Z" stroke="#111111" stroke-width="1.5"/>
+<path d="M19 31.5C19 30.6716 19.6716 30 20.5 30H22.5C23.3284 30 24 30.6716 24 31.5V33.5C24 34.3284 23.3284 35 22.5 35H20.5C19.6716 35 19 34.3284 19 33.5V31.5Z" stroke="#111111" stroke-width="1.5"/>
+<path d="M24 32.5H37M32 19.5H24M32.3235 21.6765L23.6487 30.3513" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 18.5C32 17.6716 32.6716 17 33.5 17H35.5C36.3284 17 37 17.6716 37 18.5V20.5C37 21.3284 36.3284 22 35.5 22H33.5C32.6716 22 32 21.3284 32 20.5V18.5Z" stroke="#111111" stroke-width="1.5"/>
+<path d="M34 35L35.3883 34.0537C36.4628 33.3213 37 32.9551 37 32.5C37 32.0449 36.4628 31.6787 35.3883 30.9463L34 30" stroke="#111111" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_1001_123653_clip_path" transform="translate(40 40)"><path d="M0 12C0 5.37258 5.37258 0 12 0H44C50.6274 0 56 5.37258 56 12V40C56 46.6274 50.6274 52 44 52H12C5.37258 52 0 46.6274 0 40V12Z"/>
+</clipPath></defs>
+</svg>
