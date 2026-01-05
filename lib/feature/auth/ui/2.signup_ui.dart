@@ -173,7 +173,7 @@ class SignUpUI extends StatelessWidget {
                                   child: Text(skill),
                                 ),
                               )
-                              .toList(),
+                              .toList(),// Make check
                           onChanged: (value) {
                             if (value != null) {
                               controller.selectedSkill.value = value;
