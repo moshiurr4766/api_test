@@ -1,4 +1,4 @@
-import 'package:api_test/feature/seed_home/view.dart';
+import 'package:api_test/feature/auth/ui/1.login_ui.dart';
 import 'package:get/get.dart';
 
 class OnboardingController extends GetxController {
@@ -36,7 +36,7 @@ class OnboardingController extends GetxController {
   }
 
   void onGetStarted() {
-    Get.to(SeedHomeView());
+    Get.to(LoginUI());
   }
 
   bool get isLastPage => currentPage.value == onboardingPages.length - 1;

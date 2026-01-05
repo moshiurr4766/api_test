@@ -7,4 +7,5 @@ class IconsPath {
   static const String skill = 'assets/icons/skill.svg';
   static const String user = 'assets/icons/user_icon.svg';
   static const String seedlogo = 'assets/icons/seed_logo.png';
+  static const String downArrow = 'assets/icons/down_arrow.png';
 }

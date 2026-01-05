@@ -9,16 +9,14 @@ import '../../../core/network_caller/endpoints.dart';
 import '../../../core/network_caller/network_config.dart';
 
 class LoginController extends GetxController {
-  var obscureText = true.obs;
+  var isPasswordVisible = false.obs;
   final RxBool isLoading = false.obs;
   final NetworkConfig _networkConfig = NetworkConfig();
   final TextEditingController emailController = TextEditingController();
   final TextEditingController passwordController = TextEditingController();
 
-  get isPasswordVisible => null;
-
   void toggleVisibility() {
-    obscureText.value = !obscureText.value;
+    isPasswordVisible.toggle();
   }
 
   Future<bool> login() async {
