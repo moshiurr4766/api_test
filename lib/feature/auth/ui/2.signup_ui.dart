@@ -127,7 +127,7 @@ class SignUpUI extends StatelessWidget {
 
               formSpace(),
 
-              /// 🔹 Skill / Help Needed Dropdown
+              ///  Skill / Help Needed Dropdown
               Align(
                 alignment: Alignment.centerLeft,
                 child: normalText(
@@ -165,18 +165,24 @@ class SignUpUI extends StatelessWidget {
                         child: DropdownButton<String>(
                           isExpanded: true,
                           underline: SizedBox(),
-                          value: controller.selectedSkill.value,
-                          items: controller.skillOptions
+                          value: controller.selectedRole.value == 'FOUNDER'
+                                  ? controller.selectedSkill.value
+                                  : controller.selectedNeedHelp.value,
+                          items: (controller.selectedRole.value == 'FOUNDER' 
+                                  ? controller.skillOptions 
+                                  : controller.needHelpOptions)
                               .map(
-                                (skill) => DropdownMenuItem<String>(
-                                  value: skill,
-                                  child: Text(skill),
+                                (item) => DropdownMenuItem<String>(
+                                  value: item,
+                                  child: Text(item),
                                 ),
                               )
                               .toList(),// Make check
                           onChanged: (value) {
                             if (value != null) {
-                              controller.selectedSkill.value = value;
+                              controller.selectedRole.value == 'FOUNDER'
+                                  ? controller.selectedSkill.value = value
+                                  : controller.selectedNeedHelp.value = value;
                             }
                           },
                           icon: Padding(

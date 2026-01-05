@@ -21,7 +21,9 @@ class RoleController extends GetxController {
       isLoading.value = true;
       final role = selectedIndex.value == 1 ? 'FOUNDER' : 'SEEDER';
       await Future.delayed(const Duration(milliseconds: 400));
-      Get.to(() => SignUpUI(), arguments: {'role': role});
+      Get.to(() => SignUpUI(
+        
+      ), arguments: {'role': role});
     } catch (e) {
       AppSnackbar.show(message: 'Failed to continue', isSuccess: false);
     } finally {

@@ -17,6 +17,7 @@ void main() async {
     overlays: [], // No overlays
   );
   runApp(const MyApp());
+  
 }
 void configEasyLoading() {
   EasyLoading.instance

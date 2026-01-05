@@ -22,6 +22,7 @@ class SignUpController extends GetxController {
   
   // Dropdown selections
   final RxString selectedSkill = 'Marketing'.obs;
+  final RxString selectedNeedHelp = 'Food'.obs;
   final RxString selectedNumber = '5312532'.obs;
 
   
@@ -44,6 +45,16 @@ class SignUpController extends GetxController {
     'Finance',
     'Sales',
     'Operations',
+  ];
+
+  // Need Help options
+  final List <String> needHelpOptions = [
+    'Food',
+    'Shelter',
+    'Medical Aid',
+    'Clothing',
+    'Transportation',
+    'Other',
   ];
 
   // Number options (phone country codes or predefined)
@@ -84,7 +95,7 @@ class SignUpController extends GetxController {
         "email": emailController.text.trim(),
         "password": passwordController.text.trim(),
         "role": selectedRole.value,
-        "skill": [selectedSkill.value],
+        "skill": [selectedRole.value == 'FOUNDER' ? selectedSkill.value : selectedNeedHelp.value],
         "number": selectedNumber.value,
       };
 
