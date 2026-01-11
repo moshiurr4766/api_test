@@ -1,5 +1,6 @@
 import 'package:api_test/core/const/app_colors.dart';
 import 'package:api_test/feature/Widget/appbar.dart';
+import 'package:api_test/feature/Widget/safearea.dart';
 import 'package:api_test/feature/auth/controller/ai_generate_controller.dart';
 import 'package:api_test/feature/auth/controller/home_controller.dart';
 import 'package:api_test/feature/auth/ui/0.splash_ui.dart';
@@ -51,7 +52,7 @@ class MyApp extends StatelessWidget {
         builder: (context, child) {
           return child ?? SizedBox.shrink();
         },
-        home: const AppbarWidget(),
+        home: const SafeAreaWidget(),
         initialBinding: BindingsBuilder(() {
           Get.put(HomeController());
           Get.put(AiGenerateController());
