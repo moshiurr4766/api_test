@@ -1,6 +1,8 @@
 import 'dart:convert';
 import 'dart:developer';
-import 'package:api_test/feature/screen/home_nav.dart';
+import 'package:api_test/feature/auth/ui/ai_generate_ui.dart';
+import 'package:api_test/feature/auth/ui/home_ui.dart';
+import 'package:api_test/feature/auth/ui/my_challenges_view.dart';
 import 'package:get/get.dart';
 import 'package:flutter/material.dart';
 import '../../../core/global_widgets/app_snackbar.dart';
@@ -58,22 +60,13 @@ class LoginController extends GetxController {
         final role = response["data"]["role"];
         if (role == "FOUNDER") {
           AppSnackbar.show(message: "Successfully Login", isSuccess: true);
-          Get.offAll(() => HomeBottomNav(),
-            arguments: {"role": "FOUNDER"},
-          );
-
-        }else if(role == "SEEDER"){
+          Get.offAll(() => MyChallengesView(), arguments: {"role": "FOUNDER"});
+        } else if (role == "SEEDER") {
           AppSnackbar.show(message: "Successfully Login", isSuccess: true);
-          Get.offAll(() => HomeBottomNav(),
-            arguments: {"role": "SEEDER"},
-          );
-
-        }else if(role == "ADMIN"){
+          Get.offAll(() => MyChallengesView(), arguments: {"role": "SEEDER"});
+        } else if (role == "ADMIN") {
           AppSnackbar.show(message: "Successfully Login", isSuccess: true);
-          Get.offAll(() => HomeBottomNav(),
-            arguments: {"role": "ADMIN"},
-          );
-
+          Get.offAll(() => MyChallengesView(), arguments: {"role": "ADMIN"});
         }
         await getProfile();
 
