@@ -1,3 +1,5 @@
+import 'dart:ffi';
+
 import 'package:flutter/material.dart';
 
 class WidgetList extends StatelessWidget {
@@ -6,37 +8,55 @@ class WidgetList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-
-
-
-      //OverflowBox class
-      //A widget that imposes different constraints on its child than it gets from its parent, possibly allowing the child to overflow the parent.
-
-      body: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          Center(
-            child: Container(
-              width: 100,
-              height: 100,
-              color: Theme.of(context).colorScheme.secondaryContainer,
-            
-              child: const OverflowBox(
-                maxHeight: 200,
-                maxWidth: 200,
-                child: FlutterLogo(
-                  size: 200,
+      //SizedBox
+      body: SafeArea(
+        child: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(32),
+            child: Column(
+              children: [
+                SizedBox(
+                  height: 40,
+                  width: 100,
+                  child: ElevatedButton(onPressed: () {}, child: Text("data")),
                 ),
-              ),
+                SizedBox(height: 10),
+                SizedBox(
+                  height: 40,
+                  width:double.infinity,
+                  child: ElevatedButton(onPressed: () {}, child: Text("data")),
+                )
+
+              
+              ],
             ),
-          )
-        ],
+          ),
+        ),
       ),
 
+      // //OverflowBox class
+      // //A widget that imposes different constraints on its child than it gets from its parent, possibly allowing the child to overflow the parent.
 
+      // body: Column(
+      //   mainAxisAlignment: MainAxisAlignment.center,
+      //   children: [
+      //     Center(
+      //       child: Container(
+      //         width: 100,
+      //         height: 100,
+      //         color: Theme.of(context).colorScheme.secondaryContainer,
 
-
-
+      //         child: const OverflowBox(
+      //           maxHeight: 200,
+      //           maxWidth: 200,
+      //           child: FlutterLogo(
+      //             size: 200,
+      //           ),
+      //         ),
+      //       ),
+      //     )
+      //   ],
+      // ),
 
       // //Expanded
       // //A widget that expands a child of a Row, Column, or Flex so that the child fills the available space.
