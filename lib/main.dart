@@ -7,6 +7,7 @@ import 'package:api_test/feature/auth/controller/ai_generate_controller.dart';
 import 'package:api_test/feature/auth/controller/home_controller.dart';
 import 'package:api_test/feature/auth/ui/0.splash_ui.dart';
 import 'package:api_test/feature/auth/ui/my_challenges_controller.dart';
+import 'package:api_test/feature/get_call.dart/notification_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
@@ -54,7 +55,7 @@ class MyApp extends StatelessWidget {
         builder: (context, child) {
           return child ?? SizedBox.shrink();
         },
-        home: const StackWidget(),
+        home:  NotificationsPage(),
         initialBinding: BindingsBuilder(() {
           Get.put(HomeController());
           Get.put(AiGenerateController());

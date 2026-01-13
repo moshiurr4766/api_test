@@ -24,7 +24,6 @@ class AppbarWidget extends StatelessWidget {
             ),
           ),
         ),
-   
       ),
       body: const Center(
         child: Text('This is the body of the app with an App Bar'),
