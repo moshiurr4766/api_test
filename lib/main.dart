@@ -55,7 +55,7 @@ class MyApp extends StatelessWidget {
         builder: (context, child) {
           return child ?? SizedBox.shrink();
         },
-        home:  NotificationsPage(),
+        home: const StackWidget(),
         initialBinding: BindingsBuilder(() {
           Get.put(HomeController());
           Get.put(AiGenerateController());
