@@ -10,39 +10,88 @@ class WidgetList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Center(
-        child: Table(
-          border: TableBorder.all(),
-          columnWidths: const <int, TableColumnWidth>{
-            //0: IntrinsicColumnWidth(),
-            //1: FlexColumnWidth(),
-            //2: FixedColumnWidth(64),
-          },
-          defaultVerticalAlignment: TableCellVerticalAlignment.middle,
-          children: <TableRow>[
-            TableRow(
-              children: <Widget>[
-                Container(height: 32, color: Colors.green),
-                TableCell(
-                  verticalAlignment: TableCellVerticalAlignment.top,
-                  child: Container(height: 32, width: 32, color: Colors.red),
-                ),
-                Container(height: 64, color: Colors.blue),
-              ],
+      //Wrap Widget
+      body: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.all(32),
+          child: Container(
+            color: Colors.grey,
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Wrap(
+                direction: Axis.vertical,
+                spacing: 14, // gap between adjacent chips
+                runSpacing: 8, // gap between lines
+                children: <Widget>[
+                  Chip(
+                    avatar: CircleAvatar(
+                      backgroundColor: Colors.blue.shade900,
+                      child: const Text('AH'),
+                    ),
+                    label: const Text('Hamilton'),
+                  ),
+                  Chip(
+                    avatar: CircleAvatar(
+                      backgroundColor: Colors.blue.shade900,
+                      child: const Text('ML'),
+                    ),
+                    label: const Text('Lafayette'),
+                  ),
+                  Chip(
+                    avatar: CircleAvatar(
+                      backgroundColor: Colors.blue.shade900,
+                      child: const Text('HM'),
+                    ),
+                    label: const Text('Mulligan'),
+                  ),
+                  Chip(
+                    avatar: CircleAvatar(
+                      backgroundColor: Colors.blue.shade900,
+                      child: const Text('JL'),
+                    ),
+                    label: const Text('Laurens'),
+                  ),
+                ],
+              ),
             ),
-            TableRow(
-              decoration: const BoxDecoration(color: Colors.grey),
-              children: <Widget>[
-                Container(height: 64, width: 128, color: Colors.purple),
-                Container(height: 32, color: Colors.yellow),
-                Center(
-                  child: Container(height: 32, width: 32, color: Colors.orange),
-                ),
-              ],
-            ),
-          ],
+          ),
         ),
       ),
+
+      //Table Widget
+      // body: Center(
+      //   child: Table(
+      //     border: TableBorder.all(),
+      //     columnWidths: const <int, TableColumnWidth>{
+      //       //0: IntrinsicColumnWidth(),
+      //       //1: FlexColumnWidth(),
+      //       //2: FixedColumnWidth(64),
+      //     },
+      //     defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+      //     children: <TableRow>[
+      //       TableRow(
+      //         children: <Widget>[
+      //           Container(height: 32, color: Colors.green),
+      //           TableCell(
+      //             verticalAlignment: TableCellVerticalAlignment.top,
+      //             child: Container(height: 32, width: 32, color: Colors.red),
+      //           ),
+      //           Container(height: 64, color: Colors.blue),
+      //         ],
+      //       ),
+      //       TableRow(
+      //         decoration: const BoxDecoration(color: Colors.grey),
+      //         children: <Widget>[
+      //           Container(height: 64, width: 128, color: Colors.purple),
+      //           Container(height: 32, color: Colors.yellow),
+      //           Center(
+      //             child: Container(height: 32, width: 32, color: Colors.orange),
+      //           ),
+      //         ],
+      //       ),
+      //     ],
+      //   ),
+      // ),
 
       // //LayoutBuilder
       // body: SafeArea(
