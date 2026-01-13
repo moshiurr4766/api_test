@@ -6,55 +6,87 @@ class WidgetList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      //Expanded
-      //A widget that expands a child of a Row, Column, or Flex so that the child fills the available space.
-      body: SafeArea(
-        child: Center(
-          child: Container(
-            height: 200,
-            width: double.infinity,
-            color: Colors.blueAccent,
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Row(
-                children: [
-                  Expanded(
-                    flex: 2,
-                    child: Container(
-                      height: 50,
-                      width: 50,
-                      color: Colors.amber,
-                    ),
-                  ),
-                  SizedBox(width: 10),
-                  Container(
-                    height: 50,
-                    width: 50,
-                    color: const Color.fromARGB(255, 214, 213, 209),
-                  ),
-                  SizedBox(width: 10),
 
-                  Expanded(
-                    flex: 3,
-                    child: Container(
-                      height: 50,
-                      width: 50,
-                      color: const Color.fromARGB(255, 158, 35, 72),
-                    ),
-                  ),
-                  SizedBox(width: 10),
 
-                  Container(
-                    height: 50,
-                    width: 50,
-                    color: const Color.fromARGB(255, 189, 117, 139),
-                  ),
-                ],
+
+      //OverflowBox class
+      //A widget that imposes different constraints on its child than it gets from its parent, possibly allowing the child to overflow the parent.
+
+      body: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Center(
+            child: Container(
+              width: 100,
+              height: 100,
+              color: Theme.of(context).colorScheme.secondaryContainer,
+            
+              child: const OverflowBox(
+                maxHeight: 200,
+                maxWidth: 200,
+                child: FlutterLogo(
+                  size: 200,
+                ),
               ),
             ),
-          ),
-        ),
+          )
+        ],
       ),
+
+
+
+
+
+
+      // //Expanded
+      // //A widget that expands a child of a Row, Column, or Flex so that the child fills the available space.
+      // body: SafeArea(
+      //   child: Center(
+      //     child: Container(
+      //       height: 200,
+      //       width: double.infinity,
+      //       color: Colors.blueAccent,
+      //       child: Padding(
+      //         padding: const EdgeInsets.all(16),
+      //         child: Row(
+      //           children: [
+      //             Expanded(
+      //               flex: 2,
+      //               child: Container(
+      //                 height: 50,
+      //                 width: 50,
+      //                 color: Colors.amber,
+      //               ),
+      //             ),
+      //             SizedBox(width: 10),
+      //             Container(
+      //               height: 50,
+      //               width: 50,
+      //               color: const Color.fromARGB(255, 214, 213, 209),
+      //             ),
+      //             SizedBox(width: 10),
+
+      //             Expanded(
+      //               flex: 3,
+      //               child: Container(
+      //                 height: 50,
+      //                 width: 50,
+      //                 color: const Color.fromARGB(255, 158, 35, 72),
+      //               ),
+      //             ),
+      //             SizedBox(width: 10),
+
+      //             Container(
+      //               height: 50,
+      //               width: 50,
+      //               color: const Color.fromARGB(255, 189, 117, 139),
+      //             ),
+      //           ],
+      //         ),
+      //       ),
+      //     ),
+      //   ),
+      // ),
 
       // //ConstraineBox
       // body: SafeArea(
