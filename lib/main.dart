@@ -1,7 +1,8 @@
 import 'package:api_test/core/const/app_colors.dart';
-import 'package:api_test/feature/Widget/align.dart';
+import 'package:api_test/feature/Widget/layout_widget/align.dart';
 import 'package:api_test/feature/Widget/appbar.dart';
 import 'package:api_test/feature/Widget/container.dart';
+import 'package:api_test/feature/Widget/layout_widget/aspectratio.dart';
 import 'package:api_test/feature/Widget/safearea.dart';
 import 'package:api_test/feature/Widget/stack.dart';
 import 'package:api_test/feature/auth/controller/ai_generate_controller.dart';
@@ -9,13 +10,13 @@ import 'package:api_test/feature/auth/controller/home_controller.dart';
 import 'package:api_test/feature/auth/ui/0.splash_ui.dart';
 import 'package:api_test/feature/auth/ui/my_challenges_controller.dart';
 import 'package:api_test/feature/get_call.dart/notification_page.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_instance/src/bindings_interface.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_easyloading/flutter_easyloading.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
-import 'package:get/get_core/src/get_main.dart';
-import 'package:get/get_instance/src/bindings_interface.dart';
 import 'package:get/get_navigation/src/root/get_material_app.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -56,12 +57,12 @@ class MyApp extends StatelessWidget {
         builder: (context, child) {
           return child ?? SizedBox.shrink();
         },
-        home: const AlignWidget(),
-        initialBinding: BindingsBuilder(() {
-          Get.put(HomeController());
-          Get.put(AiGenerateController());
-          Get.put(MyChallengesController());
-        }),
+        home: const AspectratioWidget(),
+        // initialBinding: BindingsBuilder(() {
+        //   Get.put(HomeController());
+        //   Get.put(AiGenerateController());
+        //   Get.put(MyChallengesController());
+        // }),
       ),
     );
   }
