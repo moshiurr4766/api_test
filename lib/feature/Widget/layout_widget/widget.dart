@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:api_test/core/const/icons_path.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 
 class WidgetList extends StatelessWidget {
   const WidgetList({super.key});
@@ -10,9 +11,27 @@ class WidgetList extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
 
+        body: SafeArea(
+          child: LayoutBuilder(builder: (context,constraints){
+            if(constraints.maxWidth<600){
+              return Scaffold(
+                body: Center(
+                  child: Text("data"),
+                ),
+              );
+            }else{
+              return Scaffold(
+                body: Center(
+                  child: Text(
+                    "Good"
+                  ),
+                ),
+              );
+            }
+          })
+        ),
 
 
-      
 
       // //GridView Count
       // body: SafeArea(
