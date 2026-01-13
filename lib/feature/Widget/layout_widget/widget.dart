@@ -9,48 +9,67 @@ class WidgetList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      //Transform
-      body: SafeArea(
-        child: Column(
-          children: [
-            Center(
-              child: ColoredBox(
-                color: Colors.transparent,
-                child: Transform(
-                  alignment: Alignment.topLeft,
-                  transform: Matrix4.skewY(0.2)..rotateZ(-math.pi / 12.0),
-                  child: Container(
-                    padding: const EdgeInsets.all(8.0),
-                    color: const Color(0xFFE8581C),
-                    child: const Text('Apartment for rent!'),
-                  ),
-                ),
-              ),
-            ),
 
-            SizedBox(height: 10),
+// body: CarouselView(
+//     scrollDirection: Axis.vertical,
+//     itemExtent: double.infinity,
+//     children: List<Widget>.generate(10, (int index) {
+//       return Center(child: Text('Item $index'));
+//     }),
+//   ),
 
-            Transform.rotate(
-              angle: math.pi / 2.5,
-              child: Icon(Icons.rotate_90_degrees_ccw),
-            ),
 
-            SizedBox(height: 10),
+body: CarouselView.weighted(
+    scrollDirection: Axis.horizontal,
+    flexWeights: const <int>[1], // Or any positive integers as long as the length of the array is 1.
+    children: List<Widget>.generate(10, (int index) {
+      return Center(child: Text('Item $index'));
+    }),
+  ),
 
-            Transform.translate(
-              offset: Offset(50, 50),
-              child: Icon(Icons.rotate_90_degrees_ccw),
-            ),
 
-            SizedBox(height: 10),
+      // //Transform
+      // body: SafeArea(
+      //   child: Column(
+      //     children: [
+      //       Center(
+      //         child: ColoredBox(
+      //           color: Colors.transparent,
+      //           child: Transform(
+      //             alignment: Alignment.topLeft,
+      //             transform: Matrix4.skewY(0.2)..rotateZ(-math.pi / 12.0),
+      //             child: Container(
+      //               padding: const EdgeInsets.all(8.0),
+      //               color: const Color(0xFFE8581C),
+      //               child: const Text('Apartment for rent!'),
+      //             ),
+      //           ),
+      //         ),
+      //       ),
 
-            Transform(
-              transform: Matrix4.identity()..setEntry(3, 2, 0.01)..rotateX(0.6),
-              child: Icon(Icons.rotate_90_degrees_ccw),
-            ),
-          ],
-        ),
-      ),
+      //       SizedBox(height: 10),
+
+      //       Transform.rotate(
+      //         angle: math.pi / 2.5,
+      //         child: Icon(Icons.rotate_90_degrees_ccw),
+      //       ),
+
+      //       SizedBox(height: 10),
+
+      //       Transform.translate(
+      //         offset: Offset(50, 50),
+      //         child: Icon(Icons.rotate_90_degrees_ccw),
+      //       ),
+
+      //       SizedBox(height: 10),
+
+      //       Transform(
+      //         transform: Matrix4.identity()..setEntry(3, 2, 0.01)..rotateX(0.6),
+      //         child: Icon(Icons.rotate_90_degrees_ccw),
+      //       ),
+      //     ],
+      //   ),
+      // ),
 
       // //SizedBox
       // body: SafeArea(
