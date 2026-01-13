@@ -10,28 +10,52 @@ class WidgetList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-
-        body: SafeArea(
-          child: LayoutBuilder(builder: (context,constraints){
-            if(constraints.maxWidth<600){
-              return Scaffold(
-                body: Center(
-                  child: Text("data"),
+      body: Center(
+        child: Table(
+          border: TableBorder.all(),
+          columnWidths: const <int, TableColumnWidth>{
+            //0: IntrinsicColumnWidth(),
+            //1: FlexColumnWidth(),
+            //2: FixedColumnWidth(64),
+          },
+          defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+          children: <TableRow>[
+            TableRow(
+              children: <Widget>[
+                Container(height: 32, color: Colors.green),
+                TableCell(
+                  verticalAlignment: TableCellVerticalAlignment.top,
+                  child: Container(height: 32, width: 32, color: Colors.red),
                 ),
-              );
-            }else{
-              return Scaffold(
-                body: Center(
-                  child: Text(
-                    "Good"
-                  ),
+                Container(height: 64, color: Colors.blue),
+              ],
+            ),
+            TableRow(
+              decoration: const BoxDecoration(color: Colors.grey),
+              children: <Widget>[
+                Container(height: 64, width: 128, color: Colors.purple),
+                Container(height: 32, color: Colors.yellow),
+                Center(
+                  child: Container(height: 32, width: 32, color: Colors.orange),
                 ),
-              );
-            }
-          })
+              ],
+            ),
+          ],
         ),
+      ),
 
-
+      // //LayoutBuilder
+      // body: SafeArea(
+      //   child: LayoutBuilder(
+      //     builder: (context, constraints) {
+      //       if (constraints.maxWidth < 600) {
+      //         return Scaffold(body: Center(child: Text("data")));
+      //       } else {
+      //         return Scaffold(body: Center(child: Text("Good")));
+      //       }
+      //     },
+      //   ),
+      // ),
 
       // //GridView Count
       // body: SafeArea(
