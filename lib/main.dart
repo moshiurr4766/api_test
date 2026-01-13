@@ -1,4 +1,5 @@
 import 'package:api_test/core/const/app_colors.dart';
+import 'package:api_test/feature/Widget/align.dart';
 import 'package:api_test/feature/Widget/appbar.dart';
 import 'package:api_test/feature/Widget/container.dart';
 import 'package:api_test/feature/Widget/safearea.dart';
@@ -55,7 +56,7 @@ class MyApp extends StatelessWidget {
         builder: (context, child) {
           return child ?? SizedBox.shrink();
         },
-        home: const StackWidget(),
+        home: const AlignWidget(),
         initialBinding: BindingsBuilder(() {
           Get.put(HomeController());
           Get.put(AiGenerateController());
