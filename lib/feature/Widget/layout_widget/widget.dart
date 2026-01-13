@@ -1,5 +1,6 @@
-import 'dart:ffi';
+import 'dart:math' as math;
 
+import 'package:api_test/core/const/icons_path.dart';
 import 'package:flutter/material.dart';
 
 class WidgetList extends StatelessWidget {
@@ -8,31 +9,73 @@ class WidgetList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      //SizedBox
+      //Transform
       body: SafeArea(
-        child: Center(
-          child: Padding(
-            padding: const EdgeInsets.all(32),
-            child: Column(
-              children: [
-                SizedBox(
-                  height: 40,
-                  width: 100,
-                  child: ElevatedButton(onPressed: () {}, child: Text("data")),
+        child: Column(
+          children: [
+            Center(
+              child: ColoredBox(
+                color: Colors.transparent,
+                child: Transform(
+                  alignment: Alignment.topLeft,
+                  transform: Matrix4.skewY(0.2)..rotateZ(-math.pi / 12.0),
+                  child: Container(
+                    padding: const EdgeInsets.all(8.0),
+                    color: const Color(0xFFE8581C),
+                    child: const Text('Apartment for rent!'),
+                  ),
                 ),
-                SizedBox(height: 10),
-                SizedBox(
-                  height: 40,
-                  width:double.infinity,
-                  child: ElevatedButton(onPressed: () {}, child: Text("data")),
-                )
-
-              
-              ],
+              ),
             ),
-          ),
+
+            SizedBox(height: 10),
+
+            Transform.rotate(
+              angle: math.pi / 2.5,
+              child: Icon(Icons.rotate_90_degrees_ccw),
+            ),
+
+            SizedBox(height: 10),
+
+            Transform.translate(
+              offset: Offset(50, 50),
+              child: Icon(Icons.rotate_90_degrees_ccw),
+            ),
+
+            SizedBox(height: 10),
+
+            Transform(
+              transform: Matrix4.identity()..setEntry(3, 2, 0.01)..rotateX(0.6),
+              child: Icon(Icons.rotate_90_degrees_ccw),
+            ),
+          ],
         ),
       ),
+
+      // //SizedBox
+      // body: SafeArea(
+      //   child: Center(
+      //     child: Padding(
+      //       padding: const EdgeInsets.all(32),
+      //       child: Column(
+      //         children: [
+      //           SizedBox(
+      //             height: 40,
+      //             width: 100,
+      //             child: ElevatedButton(onPressed: () {}, child: Text("data")),
+      //           ),
+      //           SizedBox(height: 10),
+      //           SizedBox(
+      //             height: 40,
+      //             width:double.infinity,
+      //             child: ElevatedButton(onPressed: () {}, child: Text("data")),
+      //           )
+
+      //         ],
+      //       ),
+      //     ),
+      //   ),
+      // ),
 
       // //OverflowBox class
       // //A widget that imposes different constraints on its child than it gets from its parent, possibly allowing the child to overflow the parent.
