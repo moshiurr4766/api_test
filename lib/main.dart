@@ -1,4 +1,5 @@
 import 'package:api_test/core/const/app_colors.dart';
+import 'package:api_test/feature/Widget/animation.dart';
 import 'package:api_test/feature/Widget/layout_widget/align.dart';
 import 'package:api_test/feature/Widget/appbar.dart';
 import 'package:api_test/feature/Widget/layout_widget/container.dart';
@@ -11,6 +12,10 @@ import 'package:api_test/feature/auth/controller/home_controller.dart';
 import 'package:api_test/feature/auth/ui/0.splash_ui.dart';
 import 'package:api_test/feature/auth/ui/my_challenges_controller.dart';
 import 'package:api_test/feature/get_call.dart/notification_page.dart';
+import 'package:api_test/feature/map/map_all_feature/marker/marker_view.dart';
+import 'package:api_test/feature/map/map_test/map_view.dart';
+import 'package:api_test/feature/map/test.dart';
+import 'package:api_test/feature/map/test_map.dart';
 import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_instance/src/bindings_interface.dart';
 import 'package:flutter/material.dart';
@@ -58,7 +63,7 @@ class MyApp extends StatelessWidget {
         builder: (context, child) {
           return child ?? SizedBox.shrink();
         },
-        home: const WidgetList(),
+        home: MarkerView(),
         // initialBinding: BindingsBuilder(() {
         //   Get.put(HomeController());
         //   Get.put(AiGenerateController());

@@ -10,53 +10,55 @@ class WidgetList extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      //Wrap Widget
-      body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(32),
-          child: Container(
-            color: Colors.grey,
-            child: Padding(
-              padding: const EdgeInsets.all(16),
-              child: Wrap(
-                direction: Axis.vertical,
-                spacing: 14, // gap between adjacent chips
-                runSpacing: 8, // gap between lines
-                children: <Widget>[
-                  Chip(
-                    avatar: CircleAvatar(
-                      backgroundColor: Colors.blue.shade900,
-                      child: const Text('AH'),
-                    ),
-                    label: const Text('Hamilton'),
-                  ),
-                  Chip(
-                    avatar: CircleAvatar(
-                      backgroundColor: Colors.blue.shade900,
-                      child: const Text('ML'),
-                    ),
-                    label: const Text('Lafayette'),
-                  ),
-                  Chip(
-                    avatar: CircleAvatar(
-                      backgroundColor: Colors.blue.shade900,
-                      child: const Text('HM'),
-                    ),
-                    label: const Text('Mulligan'),
-                  ),
-                  Chip(
-                    avatar: CircleAvatar(
-                      backgroundColor: Colors.blue.shade900,
-                      child: const Text('JL'),
-                    ),
-                    label: const Text('Laurens'),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
-      ),
+
+
+      // //Wrap Widget
+      // body: SafeArea(
+      //   child: Padding(
+      //     padding: const EdgeInsets.all(32),
+      //     child: Container(
+      //       color: Colors.grey,
+      //       child: Padding(
+      //         padding: const EdgeInsets.all(16),
+      //         child: Wrap(
+      //           direction: Axis.vertical,
+      //           spacing: 14, // gap between adjacent chips
+      //           runSpacing: 8, // gap between lines
+      //           children: <Widget>[
+      //             Chip(
+      //               avatar: CircleAvatar(
+      //                 backgroundColor: Colors.blue.shade900,
+      //                 child: const Text('AH'),
+      //               ),
+      //               label: const Text('Hamilton'),
+      //             ),
+      //             Chip(
+      //               avatar: CircleAvatar(
+      //                 backgroundColor: Colors.blue.shade900,
+      //                 child: const Text('ML'),
+      //               ),
+      //               label: const Text('Lafayette'),
+      //             ),
+      //             Chip(
+      //               avatar: CircleAvatar(
+      //                 backgroundColor: Colors.blue.shade900,
+      //                 child: const Text('HM'),
+      //               ),
+      //               label: const Text('Mulligan'),
+      //             ),
+      //             Chip(
+      //               avatar: CircleAvatar(
+      //                 backgroundColor: Colors.blue.shade900,
+      //                 child: const Text('JL'),
+      //               ),
+      //               label: const Text('Laurens'),
+      //             ),
+      //           ],
+      //         ),
+      //       ),
+      //     ),
+      //   ),
+      // ),
 
       //Table Widget
       // body: Center(
