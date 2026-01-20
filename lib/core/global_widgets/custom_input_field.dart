@@ -18,7 +18,7 @@ class CustomInputField extends StatelessWidget {
     this.controller,
     this.isMultiline = false,
     this.maxLines = 1,
-    this.onChanged,
+    this.onChanged, required TextInputType keyboardType, required bool obscureText,
   }) : super(key: key);
 
   @override
